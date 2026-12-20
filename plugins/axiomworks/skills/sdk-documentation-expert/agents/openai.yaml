@@ -1,0 +1,5 @@
+interface:
+  display_name: "SDK engineering"
+  short_description: "Audit SDK versions, call paths and runnable examples"
+  brand_color: "#B7291D"
+  default_prompt: "Use $sdk-documentation-expert to audit SDK versions, call paths and runnable examples."

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "A01",
+    "request": "发现一个衍生板卡型号，做产品资料核对。",
+    "deliverable": "版本和能力的继承矩阵，标识资料可见范围"
+  },
+  {
+    "id": "A02",
+    "request": "做竞品快速接入路径对标，列出证据。",
+    "deliverable": "同任务同版本的原页证据、局限、当前改法和验收问题"
+  },
+  {
+    "id": "A03",
+    "request": "把开发者体验卡点整理成首次上手记录。",
+    "deliverable": "明确给定读者、首个障碍和恢复信号"
+  },
+  {
+    "id": "B01",
+    "request": "Compare SDK signatures before and after the migration.",
+    "deliverable": "按版本标注调用对象、签名、行为及迁移测试"
+  },
+  {
+    "id": "B02",
+    "request": "检查机械结构图和航空插头的针脚定义。",
+    "deliverable": "保留图纸修订和观察面，未核信息逐项备查"
+  },
+  {
+    "id": "B03",
+    "request": "Document the ordering of callback and response events.",
+    "deliverable": "区分提交、受理、业务状态和结束"
+  },
+  {
+    "id": "C01",
+    "request": "Design the information architecture for a versioned guide.",
+    "deliverable": "每个读者任务都有入口、前提和目标"
+  },
+  {
+    "id": "C02",
+    "request": "Only polish the wording of this one sentence.",
+    "deliverable": "给出最小范围可直接采用的改句"
+  },
+  {
+    "id": "C03",
+    "request": "核对多语言 API 响应字段及数值单位。",
+    "deliverable": "分开核对标识、数值及关系，不直接复用目标锚点"
+  },
+  {
+    "id": "C04",
+    "request": "设计一份课程大纲和传感器实验指导。",
+    "deliverable": "教师说明、学生步骤、测量窗口与评价方法"
+  },
+  {
+    "id": "D01",
+    "request": "Draw a diagram for the packet lifecycle.",
+    "deliverable": "箭头有发送者、接收者、阶段与对应依据"
+  },
+  {
+    "id": "D02",
+    "request": "核实网站预览在窄屏和暗夜下的导航体验。",
+    "deliverable": "键盘、触摸、两种主题和降级条件"
+  },
+  {
+    "id": "E01",
+    "request": "Calculate a weighted quality score from the observations.",
+    "deliverable": "得分与已验证范围并列、可按相同基线复评"
+  },
+  {
+    "id": "E02",
+    "request": "Validate the built HTML anchors and offline assets.",
+    "deliverable": "按具体源和构建环境区分静态与浏览器结果"
+  },
+  {
+    "id": "E03",
+    "request": "从错误提示得到可复现的研发反馈。",
+    "deliverable": "区分问题事实、影响、预期和复验步骤"
+  },
+  {
+    "id": "F01",
+    "request": "把技术知识整理成思源笔记入库提议。",
+    "deliverable": "只生成有归属的增量提案，保留手写"
+  },
+  {
+    "id": "F02",
+    "request": "Identify the exact release candidate and excluded files.",
+    "deliverable": "按候选提交列出工作树、依赖和产物差异"
+  },
+  {
+    "id": "F03",
+    "request": "Create a weekly engineering report from local history.",
+    "deliverable": "统计提交和复验结果，区分文件数与修改次数"
+  }
+]

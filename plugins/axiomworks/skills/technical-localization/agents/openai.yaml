@@ -1,0 +1,5 @@
+interface:
+  display_name: "Technical localization"
+  short_description: "Check terminology and behavior across language editions"
+  brand_color: "#B7291D"
+  default_prompt: "Use $technical-localization to check terminology and behavior across language editions."

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Worklogs and reports"
+  short_description: "Build progress reports backed by engineering records"
+  brand_color: "#B7291D"
+  default_prompt: "Use $engineering-worklog-and-reporting to build progress reports backed by engineering records."

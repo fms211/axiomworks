@@ -1,0 +1,5 @@
+interface:
+  display_name: "Technical editing"
+  short_description: "Edit technical prose within the requested scope"
+  brand_color: "#B7291D"
+  default_prompt: "Use $technical-writing to edit technical prose within the requested scope."

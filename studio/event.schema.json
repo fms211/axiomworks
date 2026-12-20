@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AxiomWorks local handoff event",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "event_id",
+    "project",
+    "revision",
+    "kind",
+    "occurred_at",
+    "payload"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "event_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "project": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "kind": {
+      "enum": [
+        "project",
+        "product",
+        "task",
+        "agent",
+        "skill",
+        "evidence",
+        "finding",
+        "decision",
+        "review",
+        "validation",
+        "knowledge",
+        "artifact",
+        "release"
+      ]
+    },
+    "occurred_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "payload": {
+      "type": "object"
+    },
+    "visibility": {
+      "enum": [
+        "personal",
+        "internal",
+        "restricted",
+        "public",
+        "pending"
+      ]
+    }
+  }
+}

@@ -1,0 +1,5 @@
+interface:
+  display_name: "AxiomWorks"
+  short_description: "Plan and review product documentation work"
+  brand_color: "#B7291D"
+  default_prompt: "Use $axiomworks to plan and review product documentation work."

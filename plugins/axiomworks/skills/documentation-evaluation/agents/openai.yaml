@@ -1,0 +1,5 @@
+interface:
+  display_name: "Quality assessment"
+  short_description: "Score evidence and coverage, then prioritize revisions"
+  brand_color: "#B7291D"
+  default_prompt: "Use $documentation-evaluation to score evidence and coverage, then prioritize revisions."

@@ -1,0 +1,5 @@
+interface:
+  display_name: "SiYuan knowledge"
+  short_description: "Curate versioned notes and protect human annotations"
+  brand_color: "#B7291D"
+  default_prompt: "Use $siyuan-technical-knowledge to curate versioned notes and protect human annotations."

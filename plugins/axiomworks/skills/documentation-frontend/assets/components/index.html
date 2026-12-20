@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reed 板卡选型 · AxiomWorks</title>
+  <link rel="stylesheet" href="./components.css">
+  <script src="./components.js" defer></script>
+</head>
+<body class="aw-demo">
+  <main class="aw-docs" data-aw-docs>
+    <header class="aw-top">
+      <div class="aw-brand">
+        <svg class="aw-mark" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+          <rect x="12" y="12" width="488" height="488" rx="109" fill="#B7291D"/>
+          <g transform="translate(-4 20)">
+            <path fill="#FFF9E9" d="M56 359 180 105h51l122 254h-67l-82-179-83 179Z"/>
+            <path fill="#FFD166" d="m178 367 110-221 29 62-76 159Z"/>
+            <path fill="#FF7950" d="m325 284 80-177h60L353 359Z"/>
+          </g>
+        </svg>
+        AxiomWorks <span>/ Docs</span>
+      </div>
+      <nav class="aw-languages" aria-label="语言 / Language">
+        <a href="#zh-matrix" lang="zh-CN" data-aw-language="zh">中文</a>
+        <a href="#en-matrix" lang="en" data-aw-language="en">English</a>
+      </nav>
+    </header>
+    <div class="aw-intro">
+      <h1><span data-aw-text="zh" lang="zh-CN">Reed 板卡选型</span> <span data-aw-text="en" lang="en">Reed board selection</span></h1>
+      <span class="aw-sample"><span data-aw-text="zh" lang="zh-CN">虚构教学示例</span> <span data-aw-text="en" lang="en">Fictional example</span></span>
+    </div>
+    <div class="aw-page" lang="zh-CN" data-aw-locale="zh">
+      <aside class="aw-sidebar">
+        <nav aria-label="本页目录">
+          <strong>本页目录</strong>
+          <a href="#zh-matrix" data-aw-jump="matrix">适配清单</a>
+          <a href="#zh-lookup" data-aw-jump="lookup">本地查询</a>
+          <a href="#zh-missing" data-aw-jump="missing">板号缺失</a>
+        </nav>
+      </aside>
+      <div class="aw-content">
+        <p class="aw-lead">先从交付清单确认板号，再核对接口和套件。两种板卡共用软件 3.0。</p>
+        <section class="aw-matrix" data-aw-matrix>
+          <h2 id="zh-matrix" tabindex="-1" data-aw-section="matrix">适配清单</h2>
+          <div class="aw-filters" data-aw-controls hidden>
+            <label>板卡型号
+              <select data-aw-filter="board"><option value="">全部型号</option></select>
+            </label>
+            <label>接口
+              <select data-aw-filter="port"><option value="">全部接口</option></select>
+            </label>
+            <button data-aw-reset>重置</button>
+            <output data-aw-count aria-live="polite"></output>
+          </div>
+          <div class="aw-table" tabindex="0" role="region" aria-labelledby="zh-matrix">
+            <table>
+              <thead><tr><th scope="col">板号</th><th scope="col">软件</th><th scope="col">接口</th><th scope="col">适配方式</th><th scope="col">套件</th></tr></thead>
+              <tbody>
+                <tr data-board="RD-A" data-port="H1">
+                  <th scope="row">RD-A</th><td>3.0</td><td><code>H1</code></td><td>Direct</td><td>Starter</td>
+                </tr>
+                <tr data-board="RD-B" data-port="J2">
+                  <th scope="row">RD-B</th><td>3.0</td><td><code>J2</code></td><td>Bridge-2</td><td>Plus</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p data-aw-empty hidden>清单里没有这组型号和接口。请核对板号，或重置筛选。</p>
+        </section>
+        <section class="aw-lookup">
+          <h2 id="zh-lookup" tabindex="-1" data-aw-section="lookup">本地查询</h2>
+          <p>在 AxiomWorks 仓库根目录执行对应板号的命令，对照返回的四个字段。</p>
+          <div class="aw-examples">
+            <div class="aw-example" data-aw-example>
+              <div class="aw-code-head">
+                <strong>RD-A</strong>
+                <button hidden data-aw-copy aria-label="复制 RD-A 查询命令">复制命令</button>
+              </div>
+              <pre tabindex="0"><code data-aw-command>python examples/reed/lookup.py RD-A</code></pre>
+              <div class="aw-output"><span>预期结果</span><samp>RD-A / H1 / Direct / Starter</samp></div>
+              <p data-aw-status role="status"></p>
+            </div>
+            <div class="aw-example" data-aw-example>
+              <div class="aw-code-head">
+                <strong>RD-B</strong>
+                <button hidden data-aw-copy aria-label="复制 RD-B 查询命令">复制命令</button>
+              </div>
+              <pre tabindex="0"><code data-aw-command>python examples/reed/lookup.py RD-B</code></pre>
+              <div class="aw-output"><span>预期结果</span><samp>RD-B / J2 / Bridge-2 / Plus</samp></div>
+              <p data-aw-status role="status"></p>
+            </div>
+          </div>
+        </section>
+        <section class="aw-note">
+          <h2 id="zh-missing" tabindex="-1" data-aw-section="missing">板号缺失</h2>
+          <p>省略板号或输入未知板号会返回 <code>UNRESOLVED</code>。请补齐交付清单和对应的硬件修订图，再回到<a href="#zh-matrix">适配清单</a>。</p>
+        </section>
+        <p class="aw-source">示例数据来自 <code>examples/reed/parts.csv</code></p>
+      </div>
+    </div>
+    <div class="aw-page" lang="en" data-aw-locale="en">
+      <aside class="aw-sidebar">
+        <nav aria-label="On this page">
+          <strong>On this page</strong>
+          <a href="#en-matrix" data-aw-jump="matrix">Compatibility</a>
+          <a href="#en-lookup" data-aw-jump="lookup">Local lookup</a>
+          <a href="#en-missing" data-aw-jump="missing">Missing ID</a>
+        </nav>
+      </aside>
+      <div class="aw-content">
+        <p class="aw-lead">Read the board ID from the delivery record, then check the port and kit. Both boards use software 3.0.</p>
+        <section class="aw-matrix" data-aw-matrix>
+          <h2 id="en-matrix" tabindex="-1" data-aw-section="matrix">Compatibility</h2>
+          <div class="aw-filters" data-aw-controls hidden>
+            <label>Board
+              <select data-aw-filter="board"><option value="">All boards</option></select>
+            </label>
+            <label>Port
+              <select data-aw-filter="port"><option value="">All ports</option></select>
+            </label>
+            <button data-aw-reset>Reset</button>
+            <output data-aw-count aria-live="polite"></output>
+          </div>
+          <div class="aw-table" tabindex="0" role="region" aria-labelledby="en-matrix">
+            <table>
+              <thead><tr><th scope="col">Board</th><th scope="col">Software</th><th scope="col">Port</th><th scope="col">Adapter</th><th scope="col">Kit</th></tr></thead>
+              <tbody>
+                <tr data-board="RD-A" data-port="H1">
+                  <th scope="row">RD-A</th><td>3.0</td><td><code>H1</code></td><td>Direct</td><td>Starter</td>
+                </tr>
+                <tr data-board="RD-B" data-port="J2">
+                  <th scope="row">RD-B</th><td>3.0</td><td><code>J2</code></td><td>Bridge-2</td><td>Plus</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p data-aw-empty hidden>No listed board uses this combination. Check the board ID or reset the filters.</p>
+        </section>
+        <section class="aw-lookup">
+          <h2 id="en-lookup" tabindex="-1" data-aw-section="lookup">Local lookup</h2>
+          <p>Run the command for your board in the AxiomWorks repository root and compare all four fields.</p>
+          <div class="aw-examples">
+            <div class="aw-example" data-aw-example>
+              <div class="aw-code-head">
+                <strong>RD-A</strong>
+                <button hidden data-aw-copy aria-label="Copy RD-A command">Copy command</button>
+              </div>
+              <pre tabindex="0"><code data-aw-command>python examples/reed/lookup.py RD-A</code></pre>
+              <div class="aw-output"><span>Expected result</span><samp>RD-A / H1 / Direct / Starter</samp></div>
+              <p data-aw-status role="status"></p>
+            </div>
+            <div class="aw-example" data-aw-example>
+              <div class="aw-code-head">
+                <strong>RD-B</strong>
+                <button hidden data-aw-copy aria-label="Copy RD-B command">Copy command</button>
+              </div>
+              <pre tabindex="0"><code data-aw-command>python examples/reed/lookup.py RD-B</code></pre>
+              <div class="aw-output"><span>Expected result</span><samp>RD-B / J2 / Bridge-2 / Plus</samp></div>
+              <p data-aw-status role="status"></p>
+            </div>
+          </div>
+        </section>
+        <section class="aw-note">
+          <h2 id="en-missing" tabindex="-1" data-aw-section="missing">Missing ID</h2>
+          <p>An omitted or unknown ID returns <code>UNRESOLVED</code>. Obtain the delivery record and hardware revision drawing before returning to the <a href="#en-matrix">compatibility table</a>.</p>
+        </section>
+        <p class="aw-source">Sample data from <code>examples/reed/parts.csv</code></p>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

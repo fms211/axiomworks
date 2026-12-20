@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="496" viewBox="0 0 1680 496">
+  <title>AxiomWorks · Engineering from First Principles</title>
+  <defs><linearGradient id="paper" x2="1" y2=".2"><stop stop-color="#fffcf4"/><stop offset="1" stop-color="#fff2dc"/></linearGradient>
+    <linearGradient id="fade"><stop offset="0" stop-color="#fffcf4"/><stop offset=".72" stop-color="#fff7e8"/><stop offset="1" stop-color="#fff7e8" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="1680" height="496" fill="url(#paper)"/>
+  <g fill="none" stroke="#c45727" opacity=".17" stroke-width="1.4"><path d="M795 500l1000-480"/><path d="M823 20l445 480"/><path d="M858 500l1000-480"/><path d="M926 20l445 480"/><path d="M921 500l1000-480"/><path d="M1029 20l445 480"/><path d="M984 500l1000-480"/><path d="M1132 20l445 480"/><path d="M1047 500l1000-480"/><path d="M1235 20l445 480"/><path d="M1110 500l1000-480"/><path d="M1338 20l445 480"/><path d="M1173 500l1000-480"/><path d="M1441 20l445 480"/><path d="M1236 500l1000-480"/><path d="M1544 20l445 480"/><path d="M1299 500l1000-480"/><path d="M1647 20l445 480"/><path d="M1362 500l1000-480"/><path d="M1750 20l445 480"/></g>
+  <rect width="1130" height="496" fill="url(#fade)"/>
+  <g stroke="#9a3321" opacity=".65" fill="none" stroke-width="1.6" stroke-dasharray="5 8">
+    <path d="M1040 162V419M1384 12V279M1562 183V458M1136 198V484M1466 173V481"/>
+  </g>
+  <g>
+    <g transform="translate(0 150)">
+      <path d="M1040 212 1384 47 1562 239 1466 284 1366 173 1136 283Z" fill="#7e201b" stroke="#802219" stroke-width="1"/>
+      <path d="M1040 212 1136 283 1366 173 1466 284 1562 239V253L1466 299 1366 188 1136 298 1040 225Z" fill="#802219"/>
+      <path d="m1136 283 230-110v15l-230 110Z" fill="#421511" opacity=".27"/>
+      <path d="M1466 284 1562 239V253L1466 299Z" fill="#51221A" opacity=".32"/>
+      <path d="m1040 212 344-165 178 192" fill="none" stroke="#FFF3D7" stroke-opacity=".5" stroke-width="1.8"/>
+    </g>
+    <g transform="translate(0 100)">
+      <path d="M1040 212 1384 47 1562 239 1466 284 1366 173 1136 283Z" fill="#e73d27" stroke="#D52E1D" stroke-width="1"/>
+      <path d="M1040 212 1136 283 1366 173 1466 284 1562 239V253L1466 299 1366 188 1136 298 1040 225Z" fill="#D52E1D"/>
+      <path d="m1136 283 230-110v15l-230 110Z" fill="#421511" opacity=".27"/>
+      <path d="M1466 284 1562 239V253L1466 299Z" fill="#51221A" opacity=".32"/>
+      <path d="m1040 212 344-165 178 192" fill="none" stroke="#FFF3D7" stroke-opacity=".5" stroke-width="1.8"/>
+    </g>
+    <g transform="translate(0 50)">
+      <path d="M1040 212 1384 47 1562 239 1466 284 1366 173 1136 283Z" fill="#ff7042" stroke="#FC5929" stroke-width="1"/>
+      <path d="M1040 212 1136 283 1366 173 1466 284 1562 239V253L1466 299 1366 188 1136 298 1040 225Z" fill="#FC5929"/>
+      <path d="m1136 283 230-110v15l-230 110Z" fill="#421511" opacity=".27"/>
+      <path d="M1466 284 1562 239V253L1466 299Z" fill="#51221A" opacity=".32"/>
+      <path d="m1040 212 344-165 178 192" fill="none" stroke="#FFF3D7" stroke-opacity=".5" stroke-width="1.8"/>
+    </g>
+    <g transform="translate(0 0)">
+      <path d="M1040 212 1384 47 1562 239 1466 284 1366 173 1136 283Z" fill="#ffca5c" stroke="#FFC14D" stroke-width="1"/>
+      <path d="M1040 212 1136 283 1366 173 1466 284 1562 239V253L1466 299 1366 188 1136 298 1040 225Z" fill="#FFC14D"/>
+      <path d="m1136 283 230-110v15l-230 110Z" fill="#421511" opacity=".27"/>
+      <path d="M1466 284 1562 239V253L1466 299Z" fill="#51221A" opacity=".32"/>
+      <path d="m1040 212 344-165 178 192" fill="none" stroke="#FFF3D7" stroke-opacity=".5" stroke-width="1.8"/>
+    </g>
+  </g>
+  <path d="M968 246 1384 47l231 249" fill="none" stroke="#AA3924" stroke-width="1.5"/>
+  <g fill="#fffaf0" stroke="#ab321e" stroke-width="3"><circle cx="1384" cy="47" r="6.5"/><circle cx="1040" cy="212" r="6.5"/><circle cx="1562" cy="239" r="6.5"/></g>
+  <g transform="translate(85 74) scale(.19)"><rect x="12" y="12" width="488" height="488" rx="109" fill="#B7291D"/>
+    <g transform="translate(-4 20)"><path fill="#FFF9E9" d="M56 359 180 105h51l122 254h-67l-82-179-83 179Z"/>
+  <path fill="#FFD166" d="m178 367 110-221 29 62-76 159Z"/>
+  <path fill="#FF7950" d="m325 284 80-177h60L353 359Z"/></g>
+  </g>
+  <text x="83" y="305" fill="#291B17" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="136" letter-spacing="-7">Axiom<tspan fill="#B7291D">Works</tspan></text>
+  <text x="93" y="383" font-family="Georgia, serif" fill="#63352C" font-size="42" font-style="italic" letter-spacing=".15">Engineering from First Principles.</text>
+  <rect y="487" width="1680" height="9" fill="#B7291D"/>
+  <rect x="1107" y="487" width="573" height="9" fill="#F5522C"/>
+  <rect x="1400" y="487" width="280" height="9" fill="#FFCA5C"/>
+</svg>

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Product engineering feedback"
+  short_description: "Reproduce defects and prepare engineering feedback"
+  brand_color: "#B7291D"
+  default_prompt: "Use $product-engineering-review to reproduce defects and prepare engineering feedback."

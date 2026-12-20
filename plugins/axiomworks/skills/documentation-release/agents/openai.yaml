@@ -1,0 +1,5 @@
+interface:
+  display_name: "Engineering delivery"
+  short_description: "Scope a build, verify the artifact and plan a release"
+  brand_color: "#B7291D"
+  default_prompt: "Use $documentation-release to scope a build, verify the artifact and plan a release."

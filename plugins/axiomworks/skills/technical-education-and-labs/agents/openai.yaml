@@ -1,0 +1,5 @@
+interface:
+  display_name: "Labs and courses"
+  short_description: "Build a syllabus, reproducible labs and grading criteria"
+  brand_color: "#B7291D"
+  default_prompt: "Use $technical-education-and-labs to build a syllabus, reproducible labs and grading criteria."

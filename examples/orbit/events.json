@@ -1,0 +1,54 @@
+{
+  "contract": "Orbit mock 2.1",
+  "jobs": [
+    {
+      "key": "a",
+      "accepted": 202,
+      "timeline": [
+        {
+          "sequence": 1,
+          "status": "QUEUED"
+        },
+        {
+          "sequence": 2,
+          "status": "PROCESSING"
+        },
+        {
+          "sequence": 3,
+          "status": "COMPLETE",
+          "artifact": "demo.csv"
+        },
+        {
+          "sequence": 3,
+          "status": "COMPLETE",
+          "artifact": "demo.csv"
+        }
+      ]
+    },
+    {
+      "key": "b",
+      "accepted": 202,
+      "timeline": [
+        {
+          "sequence": 1,
+          "status": "QUEUED"
+        },
+        {
+          "sequence": 2,
+          "status": "FAILED",
+          "reason": "COLUMN_UNAVAILABLE"
+        }
+      ]
+    },
+    {
+      "key": "c",
+      "accepted": 202,
+      "timeline": [
+        {
+          "sequence": 1,
+          "status": "QUEUED"
+        }
+      ]
+    }
+  ]
+}

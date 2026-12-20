@@ -1,0 +1,5 @@
+interface:
+  display_name: "Technical visualization"
+  short_description: "Turn system behavior into diagrams and visual experiments"
+  brand_color: "#B7291D"
+  default_prompt: "Use $technical-visualization to turn system behavior into diagrams and visual experiments."

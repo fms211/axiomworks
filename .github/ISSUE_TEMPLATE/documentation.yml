@@ -1,0 +1,27 @@
+name: "Documentation or SDK finding"
+description: "Report a reproducible problem in a guide, skill, tool or example."
+body:
+  - type: input
+    id: location
+    attributes:
+      label: "Edition, version and file or section"
+    validations:
+      required: true
+  - type: textarea
+    id: task
+    attributes:
+      label: "What were you trying to do?"
+      description: "Give the minimum reproducible steps. Use public or synthetic inputs."
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: "Expected and observed results"
+      description: "Include a redacted excerpt. Keep access keys and private documents out of the issue."
+    validations:
+      required: true
+  - type: textarea
+    id: check
+    attributes:
+      label: "How could someone verify a correction?"

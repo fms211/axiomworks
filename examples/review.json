@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "report_id": "kestrel-lab",
+  "title": "Kestrel 传感器 SDK · 发布前评审",
+  "revision": "0.9.2",
+  "scope": "离线教学样例 · 审查首次接入、订阅频率和回调迁移。评分与意见均为演示数据。",
+  "dimensions": [
+    {
+      "id": "Q01",
+      "status": "verified",
+      "score": 65,
+      "evidence": "调用方式已比对旧版、新版头文件和迁移稿。发现一处回调对象错位。"
+    },
+    {
+      "id": "Q02",
+      "status": "verified",
+      "score": 80,
+      "evidence": "首次接入有下载与订阅路径。恢复状态缺少验证入口。"
+    },
+    {
+      "id": "Q03",
+      "status": "verified",
+      "score": 70,
+      "evidence": "调用图只标出配置应答，实际数据到达率需要独立测量。"
+    },
+    {
+      "id": "Q04",
+      "status": "verified",
+      "score": 75,
+      "evidence": "首帧检查表覆盖成功及超时，尚需解释示例输出顺序。"
+    },
+    {
+      "id": "Q05",
+      "status": "verified",
+      "score": 70,
+      "evidence": "订阅片段与目标头文件做类型对照，迁移片段仍使用旧版方法。"
+    },
+    {
+      "id": "Q06",
+      "status": "verified",
+      "score": 95,
+      "evidence": "任务入口集中，锚点有一处重复。"
+    },
+    {
+      "id": "Q07",
+      "status": "verified",
+      "score": 92,
+      "evidence": "检查了三段关键术语和指代，单位展示可进一步明确。"
+    },
+    {
+      "id": "Q08",
+      "status": "verified",
+      "score": 80,
+      "evidence": "逐项对照配置图与实际接收流程。"
+    },
+    {
+      "id": "Q10",
+      "status": "verified",
+      "score": 78,
+      "evidence": "三条故障路径均有首查项，重连后缺少恢复信号。"
+    },
+    {
+      "id": "Q11",
+      "status": "verified",
+      "score": 90,
+      "evidence": "中英文逐段核对，英文版沿用了毫秒旧示例。"
+    }
+  ],
+  "issues": [
+    {
+      "id": "KST-101",
+      "severity": "P1",
+      "dimension": "Q01",
+      "title": "回调仍注册在旧客户端上",
+      "path": "guide/quickstart.md",
+      "line": 42,
+      "original": "client.onData(reader);",
+      "problem": "0.9.2 的数据回调已迁移至通道对象。读者复制旧版语句后，编译器找不到该成员。",
+      "evidence": "教学样本 · include/channel.hpp 中的 Channel::onData。旧版 0.8.4 中方法属于 Client。",
+      "suggestion": "在建立连接前取得 channel，再注册 channel.onData(reader)。旧版语句只放入版本对照。",
+      "feedback": [
+        {
+          "role": "SDK 工程师",
+          "text": "对两个版本分别做最小类型检查，避免跨版本替换。"
+        }
+      ],
+      "retest": "用 0.9.2 头文件编译快启片段，再用 0.8.4 检查历史示例。"
+    },
+    {
+      "id": "KST-102",
+      "severity": "P2",
+      "dimension": "Q03",
+      "title": "配置应答与实测频率混在一起",
+      "path": "reference/reports.md",
+      "line": 58,
+      "original": "收到 20 Hz 应答后，程序每秒会收到 20 帧。",
+      "problem": "应答确认目标值。调度、数据源和观测窗口都会影响实际回调计数。",
+      "evidence": "教学样本 · 2.00 秒内回调计数从 121 增至 159，平均到达率为 19 Hz。",
+      "suggestion": "将应答与测量分为两列，列出计数增量与单调时钟经过的秒数。",
+      "feedback": [
+        {
+          "role": "协议工程师",
+          "text": "窗口中发生断连时将该样本标为中断，保留日志。"
+        }
+      ],
+      "retest": "给读者同一组计数，核对能否分别说明 20 Hz 和 19 Hz。"
+    },
+    {
+      "id": "KST-103",
+      "severity": "P2",
+      "dimension": "Q10",
+      "title": "重连排障缺少恢复判据",
+      "path": "help/recovery.md",
+      "line": 26,
+      "original": "连接恢复后即可继续采集。",
+      "problem": "读者只看到传输恢复提示，无法判断应用是否收到新一帧数据。",
+      "evidence": "教学样本 · 传输重连发生在 14.0 s，第一帧新数据到达于 14.4 s。",
+      "suggestion": "等待新会话的帧序号和时间戳，超时后核对订阅状态并记录会话标识。",
+      "feedback": [
+        {
+          "role": "读者试读",
+          "text": "说明从哪里获取新会话标识。"
+        }
+      ],
+      "retest": "分别用只有连接事件、连接事件加新帧两种日志重走排查。"
+    },
+    {
+      "id": "KST-104",
+      "severity": "P3",
+      "dimension": "Q06",
+      "title": "接口目录有两个同名锚点",
+      "path": "api/index.html",
+      "line": 17,
+      "original": "<a id=\"sample-rate\"></a><h2 id=\"sample-rate\">采样率</h2>",
+      "problem": "手写锚点与自动生成的标题 ID 相同，两个目录入口定位到同一个重复标识。",
+      "evidence": "教学样本 · 一个 ID 对应独立链接和标题两个元素。",
+      "suggestion": "保留标题的 sample-rate 标识，移除紧邻的重复空链接，并核对历史深链。",
+      "feedback": [
+        {
+          "role": "网站工程师",
+          "text": "复验鼠标、键盘和外部深链都能落到标题。"
+        }
+      ],
+      "retest": "重新生成 HTML，确认 sample-rate 在目标页唯一，两个入口可用。"
+    },
+    {
+      "id": "KST-105",
+      "severity": "P2",
+      "dimension": "Q11",
+      "title": "英文示例把秒数写入毫秒字段",
+      "path": "en/quickstart.md",
+      "line": 71,
+      "original": "Set timeout_ms to 2 for a two-second timeout.",
+      "problem": "SDK 对该字段的约定为毫秒。英文值对应 2 毫秒。",
+      "evidence": "教学样本 · API 字段表 timeout_ms 使用毫秒，中文同段是 2000。",
+      "suggestion": "Use timeout_ms = 2000 to wait up to two seconds for transmission.",
+      "feedback": [
+        {
+          "role": "技术文档工程师",
+          "text": "同时检查代码、定义和错误分支的时间单位。"
+        }
+      ],
+      "retest": "逐项比对两种语言的输入值和单位，验证示例中对应的等待条件。"
+    }
+  ]
+}

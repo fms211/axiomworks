@@ -1,0 +1,5 @@
+interface:
+  display_name: "Documentation research"
+  short_description: "Compare developer journeys using matched evidence"
+  brand_color: "#B7291D"
+  default_prompt: "Use $developer-docs-research to compare developer journeys using matched evidence."

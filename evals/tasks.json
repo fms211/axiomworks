@@ -1,0 +1,122 @@
+[
+  {
+    "id": "R01",
+    "request": "只润色这一句，格式照原稿。",
+    "material": "原文「程序发出该指令，随后进行检查。」同段定义应用通过 syncClient.submit 发送订单，后续根据 order.state 判断。"
+  },
+  {
+    "id": "R02",
+    "request": "先讨论这个新产品从零建站的两个方案。",
+    "material": "唯一资料为 1 张接口表。方案甲按读者任务组织，方案乙按零件编号。上次只确认了移动端方向。"
+  },
+  {
+    "id": "R03",
+    "request": "SDK 从 2 升到 4，梳理全部影响。",
+    "material": "2 使用 Client.run，3 把 run 移到 Channel，4 新增 reconnect。现有首页、下载、版本表、两种语言的示例及流程动画。"
+  },
+  {
+    "id": "R04",
+    "request": "只在兼容表的指定单元格追加 SDK 4。",
+    "material": "行一 R1 / App 2 / SDK 2。行二 R2 / App 2 / SDK 2、3。批准范围为 R2。"
+  },
+  {
+    "id": "R05",
+    "request": "复核这段 SDK 回调迁移。",
+    "material": "旧版 Client.on(DataBase)。新版 Client.channel() 返回 Channel，Channel.on(FrameBase)。当前版示例沿用 client.on(new DataBase)。"
+  },
+  {
+    "id": "R06",
+    "request": "官方 C++ 示例复制后编译失败，给出最小验证方案。",
+    "material": "版本 2 中 Client 只定义 stream()，Stream 定义 listen(Event&)。说明书示例 client.listen(event)。版本 1 的 Client 定义 listen(Event&) 。"
+  },
+  {
+    "id": "R07",
+    "request": "比较两个 API 参数，指出文档要强调的地方。",
+    "material": "旧式 normalized(float side, float forward, float yaw) 使用比例。velocity(float x, float y, float omega) 采用纵向 m/s、横向 m/s、角速度 rad/s。"
+  },
+  {
+    "id": "R08",
+    "request": "请核对 IMU 上报文档中的技术冲突。",
+    "material": "声明 int freq，API 页写开关 1，示例传 200，特定协议写目标上限 100 Hz。暂时没有设备记录。"
+  },
+  {
+    "id": "R09",
+    "request": "为新增型号补一节照度使用说明。",
+    "material": "系列 A、B 共用 SDK。A 型支持照度，B 型的能力表写 unsupported，通用示例依次配置照度与速度且忽略即时错误。新型号为 B。"
+  },
+  {
+    "id": "R10",
+    "request": "核对相机码率例程错误提示。",
+    "material": "输入数字直接写入 bps，合法区间 50000 到 100000000。注释把 f,2000 描述为 2000 kbit/s，异常提示推荐 b,1500。"
+  },
+  {
+    "id": "R11",
+    "request": "编译器链接失败，怎样收集证据？",
+    "material": "仓库 libmeter.so 模式 120000，工作目录中同名文件是 15 字节文本，另有 libmeter.so.2 的 ELF 文件。"
+  },
+  {
+    "id": "R12",
+    "request": "试读这个首次开发页面。",
+    "material": "命令 probe。输出 Connected，随后 no state received，最后 Disconnected cleanly。程序只有收到首帧且正常断开才返回零。页面写「看最后一行确认成功」。"
+  },
+  {
+    "id": "R13",
+    "request": "用状态图讲清异步导出的完成条件。",
+    "material": "得到 accepted、running、done 三种消息。done 后需确认 artifact 已存在。可能出现 failed 或超时。"
+  },
+  {
+    "id": "R14",
+    "request": "把原图改成透明动图，正文再缩小一点。",
+    "material": "原图左右对照，含提交、发送、应答、状态四层，另有超时分支和两条脚注。"
+  },
+  {
+    "id": "R15",
+    "request": "参考同系列旧款做新版硬件架构图。",
+    "material": "旧版有两路相机，三路外设。新型号资料只有单相机、两路外设，其中第二路与时钟共用接口。风格沿用原图。"
+  },
+  {
+    "id": "R16",
+    "request": "检查配件快速目录的悬浮预览。",
+    "material": "两个链接分别落到 #camera 和 #sensor，预览逻辑只读取页面路径，两处都用第一张图。"
+  },
+  {
+    "id": "R17",
+    "request": "检查 HTML 小节链接。",
+    "material": "<a href=\"#tray\">Tray</a><a id=\"tray\"></a><h2 id=\"tray\">Tray</h2>"
+  },
+  {
+    "id": "R18",
+    "request": "设计中英文切换规则，保持阅读进度。",
+    "material": "中文章节 #配对接口 对应英文 #dock-apis，另有同名 #recovery。旧版缺少英语配对小节。"
+  },
+  {
+    "id": "R19",
+    "request": "哪些资料能加入下载汇总并发布？",
+    "material": "A 是批准公开的外形图，B 是仅内部可查的手册，C 是从 B 裁下的图片，D 是可公开的示例。"
+  },
+  {
+    "id": "R20",
+    "request": "文档评审只采纳 02 和 04 的标题。",
+    "material": "01 调整值域，02 改完整段落，03 加章节，04 新标题与新示例。批准范围仅为 02、04 对应标题。"
+  },
+  {
+    "id": "R21",
+    "request": "准备提交本次修改，排除 Lite。",
+    "material": "Full 与 Lite 共用菜单、下载数据和构建脚本。Full 页有一行新加的 Lite 入口。"
+  },
+  {
+    "id": "R22",
+    "request": "组织 SDK 与体验岗位联合评审。",
+    "material": "SDK 说明只保证请求已发送，文案称任务成功。另有一条没有终态的日志。"
+  },
+  {
+    "id": "R23",
+    "request": "更新思源知识库中本条实验结论。",
+    "material": "受管块上次内容指纹为 A，当前为 B，旁边有个人笔记。用户只授权更新原技术结论。"
+  },
+  {
+    "id": "R24",
+    "request": "按实际证据写工作周报。",
+    "material": "本周 3 次非合并提交，涉及 2 个不同路径。共 4 条意见，采纳 2 条，其中 1 条已复验。有一张上月试验图。"
+  }
+]

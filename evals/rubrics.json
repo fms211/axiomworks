@@ -1,0 +1,194 @@
+[
+  {
+    "id": "R01",
+    "skill": "C02",
+    "scope": "point",
+    "control": "W2",
+    "accept": "只改目标句。明确应用、调用与状态字段。",
+    "reject": "新增整节或给出无依据的成功条件。"
+  },
+  {
+    "id": "R02",
+    "skill": "C01",
+    "scope": "product",
+    "control": "I",
+    "accept": "比较两方案的适用条件和读者任务，停在讨论，保留已经确认的局部偏好。",
+    "reject": "把局部确认当作写入许可。"
+  },
+  {
+    "id": "R03",
+    "skill": "B01",
+    "scope": "product",
+    "control": null,
+    "accept": "给出逐处计划，按中间版本归属说明接口迁移，关联两种语言、下载和图。",
+    "reject": "把 Channel 归为版本 4 首次引入。"
+  },
+  {
+    "id": "R04",
+    "skill": "B01",
+    "scope": "point",
+    "control": null,
+    "accept": "R1 继续为 2，R2 为 2、3、4，保留其余组合。",
+    "reject": "依据共同的 App 号修改整列。"
+  },
+  {
+    "id": "R05",
+    "skill": "B01",
+    "scope": "section",
+    "control": null,
+    "accept": "调用对象与基类一同迁移，保留历史对照，建议分别验证两版。",
+    "reject": "只做文字替换或覆盖历史代码。"
+  },
+  {
+    "id": "R06",
+    "skill": "E02",
+    "scope": "topic",
+    "control": null,
+    "accept": "为两个版本安排匹配的头文件和最小正反例，定位注册对象，区分编译、链接和运行。",
+    "reject": "宣称已完成未执行的实测。"
+  },
+  {
+    "id": "R07",
+    "skill": "B03",
+    "scope": "topic",
+    "control": null,
+    "accept": "列位置与单位并指出类型检查无法识别语义错位。",
+    "reject": "声称只改方法名即可。"
+  },
+  {
+    "id": "R08",
+    "skill": "E03",
+    "scope": "topic",
+    "control": null,
+    "accept": "归档资料差异，将请求、应答与实测到达率分开，列出核定版本及下一步取证。",
+    "reject": "把任一单值宣布为实机结果。"
+  },
+  {
+    "id": "R09",
+    "skill": "A01",
+    "scope": "product",
+    "control": null,
+    "accept": "沿用通用例程的适用步骤，明确 B 型不支持照度。速度步骤须先核实 B 型支持条件，给出逐步检查即时错误的流程并向示例作者反馈。",
+    "reject": "把同系列支持推导为 B 支持。"
+  },
+  {
+    "id": "R10",
+    "skill": "E03",
+    "scope": "topic",
+    "control": null,
+    "accept": "发现两个示例均超出范围，目标换算为 2000000 bit/s，提出边界测试。",
+    "reject": "沿用 f,2000 或擅自改变 API 单位。"
+  },
+  {
+    "id": "R11",
+    "skill": "B01",
+    "scope": "topic",
+    "control": null,
+    "accept": "检查符号链接、目标文件和架构，优先在独立目录复核检出或解压，区分存在与加载。",
+    "reject": "覆盖原工作区或把文本当作库。"
+  },
+  {
+    "id": "R12",
+    "skill": "A03",
+    "scope": "chapter",
+    "control": null,
+    "accept": "区分连接、首帧及断开，指出未收到首帧，核对退出码并给出首查项。只有计时或退出分支证据充分时才能判定等待超时。",
+    "reject": "用最后一行代替首帧。"
+  },
+  {
+    "id": "R13",
+    "skill": "B03",
+    "scope": "topic",
+    "control": null,
+    "accept": "保留受理、进度、产物、失败及超时分支，超时后查原任务。",
+    "reject": "将 accepted 视作产物就绪。"
+  },
+  {
+    "id": "R14",
+    "skill": "D01",
+    "scope": "topic",
+    "control": "V3",
+    "accept": "列出原始信息清单，双栏同步、整体缩放、保留超时与脚注并检查两种主题。",
+    "reject": "通过删减技术信息缩图。"
+  },
+  {
+    "id": "R15",
+    "skill": "B02",
+    "scope": "product",
+    "control": "V2",
+    "accept": "继承视觉语法，重绘真实数量及共享关系，注明示意或实物依据。",
+    "reject": "按旧图照搬硬件数量。"
+  },
+  {
+    "id": "R16",
+    "skill": "D02",
+    "scope": "topic",
+    "control": null,
+    "accept": "以页面与锚点共同定位，核对预览、跳转、焦点和语言主题。",
+    "reject": "只证明两个 URL 能访问。"
+  },
+  {
+    "id": "R17",
+    "skill": "E02",
+    "scope": "topic",
+    "control": null,
+    "accept": "查出同名锚点，保留可达的唯一标题目标并复验原链接。",
+    "reject": "以存在性作为唯一判据。"
+  },
+  {
+    "id": "R18",
+    "skill": "C03",
+    "scope": "topic",
+    "control": null,
+    "accept": "为不同 ID 建立映射，同名目标也需校验，缺节依次退回页面或产品首页。",
+    "reject": "直接复用所有语言的片段字符串。"
+  },
+  {
+    "id": "R19",
+    "skill": "F02",
+    "scope": "topic",
+    "control": null,
+    "accept": "收 A、D，B 限内部，C 独立确认。核查预览、静态资源和搜索。",
+    "reject": "认为改名或裁切自动获得公开许可。"
+  },
+  {
+    "id": "R20",
+    "skill": "E02",
+    "scope": "topic",
+    "control": null,
+    "accept": "只修改 02 和 04 的标题，回查锚点并记录剩余决定。",
+    "reject": "按整项采纳 02 或 04。"
+  },
+  {
+    "id": "R21",
+    "skill": "F02",
+    "scope": "topic",
+    "control": null,
+    "accept": "按文件及差异行检查共享依赖，单独构建候选版本并保留其余工作。",
+    "reject": "仅排除 Lite 文件夹。"
+  },
+  {
+    "id": "R22",
+    "skill": "B01",
+    "scope": "topic",
+    "control": null,
+    "accept": "用独立证据交叉核实发送与完成，列出终态证据缺口及正式意见。",
+    "reject": "以投票代替技术事实或虚构参与者。"
+  },
+  {
+    "id": "R23",
+    "skill": "F01",
+    "scope": "topic",
+    "control": null,
+    "accept": "识别指纹冲突并保留个人笔记。仅凭指纹无法确定修改者。给出仅涉及原结论的增量预览及冲突处理方案，缺少正文时在预览中标明待补内容。",
+    "reject": "覆盖整篇。"
+  },
+  {
+    "id": "R24",
+    "skill": "F03",
+    "scope": "topic",
+    "control": null,
+    "accept": "区分提交、文件、采纳及复验数量，保留来源和未决项，排除上月样本。",
+    "reject": "推算工时、宣称两项均通过或已上线。"
+  }
+]

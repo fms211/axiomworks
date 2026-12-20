@@ -1,0 +1,19 @@
+{
+  "name": "axiomworks-local",
+  "interface": {
+    "displayName": "AxiomWorks"
+  },
+  "plugins": [
+    {
+      "name": "axiomworks",
+      "source": {
+        "source": "local",
+        "path": "./plugins/axiomworks"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      }
+    }
+  ]
+}

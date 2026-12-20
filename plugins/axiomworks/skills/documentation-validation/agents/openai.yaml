@@ -1,0 +1,5 @@
+interface:
+  display_name: "Verification"
+  short_description: "Check code, links, HTML and task completion evidence"
+  brand_color: "#B7291D"
+  default_prompt: "Use $documentation-validation to check code, links, HTML and task completion evidence."

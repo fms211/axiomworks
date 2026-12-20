@@ -1,0 +1,5 @@
+interface:
+  display_name: "Product evidence"
+  short_description: "Trace product claims to revisions and primary evidence"
+  brand_color: "#B7291D"
+  default_prompt: "Use $product-technical-research to trace product claims to revisions and primary evidence."

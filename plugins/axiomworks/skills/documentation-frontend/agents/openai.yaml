@@ -1,0 +1,5 @@
+interface:
+  display_name: "Documentation sites"
+  short_description: "Improve navigation, search, previews and responsive UI"
+  brand_color: "#B7291D"
+  default_prompt: "Use $documentation-frontend to improve navigation, search, previews and responsive UI."

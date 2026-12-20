@@ -1,0 +1,5 @@
+interface:
+  display_name: "Documentation architecture"
+  short_description: "Map developer tasks to sections, links and prerequisites"
+  brand_color: "#B7291D"
+  default_prompt: "Use $docs-information-architecture to map developer tasks to sections, links and prerequisites."

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "project": "",
+  "scope": {
+    "products": [],
+    "languages": [],
+    "versions": {},
+    "allowed_paths": [],
+    "visibility": "internal"
+  },
+  "baseline": {
+    "revision": "",
+    "verified_at": null
+  },
+  "task": {
+    "request": "",
+    "scenario": null,
+    "scope": null,
+    "research": null,
+    "technical": null,
+    "mode": "I",
+    "writing": null,
+    "visual": null
+  },
+  "decisions": [],
+  "evidence": [],
+  "issues": [],
+  "deliverables": [],
+  "knowledge": {
+    "provider": "siyuan",
+    "mode": "proposal"
+  },
+  "next_review": null
+}

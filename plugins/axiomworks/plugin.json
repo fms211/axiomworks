@@ -1,0 +1,39 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "axiomworks",
+  "version": "1.0.0-alpha.1",
+  "description": "Research SDKs and hardware, author multilingual developer guides, validate examples and turn evidence into actionable reviews.",
+  "author": {
+    "name": "FMS"
+  },
+  "keywords": [
+    "developer-documentation",
+    "sdk",
+    "engineering",
+    "quality",
+    "education"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "AxiomWorks",
+        "shortDescription": "Technical documentation studio",
+        "longDescription": "Plan a product guide, compare SDK releases, design a lab or review a multilingual documentation site with independent technical and reader checks.",
+        "developerName": "FMS",
+        "category": "Developer Tools",
+        "logo": "./assets/icon.png",
+        "composerIcon": "./assets/icon.png",
+        "brandColor": "#B7291D",
+        "brandColorDark": "#FFD166",
+        "capabilities": [
+          "Writing"
+        ],
+        "defaultPrompt": [
+          "请用 AxiomWorks 审查这份 SDK 的首次开发流程，先给出可复核的改进清单。",
+          "Plan a bilingual developer guide for the supplied product. Map every claim to its version and evidence.",
+          "Design a lab that compares a configured data rate with the actual callback rate."
+        ]
+      }
+    }
+  }
+}

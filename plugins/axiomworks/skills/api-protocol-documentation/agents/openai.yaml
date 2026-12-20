@@ -1,0 +1,5 @@
+interface:
+  display_name: "API contracts"
+  short_description: "Document API behavior, protocols and data semantics"
+  brand_color: "#B7291D"
+  default_prompt: "Use $api-protocol-documentation to document API behavior, protocols and data semantics."

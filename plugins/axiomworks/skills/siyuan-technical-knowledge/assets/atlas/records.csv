@@ -1,0 +1,3 @@
+id,product,version,claim,unit,evidence,verification,visibility
+mica-temperature-a,Mica,A,Sensor.temperature,0.1 deg C,before/mica.py,fixture,teaching
+mica-temperature-b,Mica,B,Sensor.temperature,deg C,after/mica.py,fixture,teaching

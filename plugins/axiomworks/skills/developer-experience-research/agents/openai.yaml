@@ -1,0 +1,5 @@
+interface:
+  display_name: "Developer journeys"
+  short_description: "Find where first-time readers and integrators stall"
+  brand_color: "#B7291D"
+  default_prompt: "Use $developer-experience-research to find where first-time readers and integrators stall."

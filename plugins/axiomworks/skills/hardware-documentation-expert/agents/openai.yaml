@@ -1,0 +1,5 @@
+interface:
+  display_name: "Hardware interfaces"
+  short_description: "Verify hardware variants, drawings and interface tables"
+  brand_color: "#B7291D"
+  default_prompt: "Use $hardware-documentation-expert to verify hardware variants, drawings and interface tables."
